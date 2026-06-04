@@ -29,3 +29,4 @@ A task management application built with Flutter that helps users track tasks wi
 - SharedPreferences (local storage)
 - flutter_local_notifications
 - timezone
+
