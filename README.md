@@ -1,7 +1,7 @@
 # 📝 Task Manager - Flutter To-Do App
 
 ### See App images Here:
-![Alt text](App Images/)
+![Alt text] (App Images/)
 
 A task management application built with Flutter that helps users track tasks with deadlines, receive notifications, and organize tasks by status (Active, Finished, Failed).
 
