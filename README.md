@@ -34,5 +34,5 @@ A task management application built with Flutter that helps users track tasks wi
 - timezone
 # NOTE
 This project was just a test of skills, and more importantly trying to choose a speciality.
-Im not really that much into flutter or mobile applications developement in general.
+Im not really that much into flutter.
 
